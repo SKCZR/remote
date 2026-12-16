@@ -1,1 +1,6 @@
 skand is such a hard working person. he follows every rules
+<<<<<<< HEAD
+changed via main branch.
+=======
+changed via feature1 branch.
+>>>>>>> feature1
